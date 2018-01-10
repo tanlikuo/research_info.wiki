@@ -26,5 +26,5 @@ Apply at [MyGrants](http://portal.mygrants.gov.my/) website. Applications should
   - apply through [MyUM](http://myum.um.edu.my/) Main Menu: Postgraduate → Research → Thesis
 ## Reference Documentation / Forms
 (last updated 10 Jan 2018)
-- Candidature requirements checklist, ref: [IPS](http://ips.um.edu.my/students/current-students/thesis)
-- Thesis preparation guidelines, ref: [IPS](http://ips.um.edu.my/students/current-students/thesis)
+- [Candidature requirements checklist](../blob/master/cr---doctoral-by-research.pdf), ref: [IPS](http://ips.um.edu.my/students/current-students/thesis)
+- [Thesis preparation guidelines](../blob/master/mh-15-9-2017-guidelines-for-preparation-of-research-project-dissertation-and-thesis-2017.pdf), ref: [IPS](http://ips.um.edu.my/students/current-students/thesis)
