@@ -29,7 +29,7 @@ Apply at [MyGrants](http://portal.mygrants.gov.my/) website. Applications should
   - send circular through UMInfo mailing list
   - collect attendance list [✔] and committee assessment [✔] and send to Dean's office
 - Present your **Thesis Seminar** before your 3 Months' Notice.
-  - 
+  - (missing info)
   - send circular through UMInfo mailing list
   - collect attendance list [✔] and committee assessment [✔] and send to Dean's office
 - Submit your **3 Months' Notice** before submitting your thesis / viva voce.
