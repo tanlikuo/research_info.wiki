@@ -12,16 +12,26 @@ Apply at [MyGrants](http://portal.mygrants.gov.my/) website. Applications should
 * Skim Geran Penyelidikan Trans-Disiplinari (TRGS) -- (Trans-Disciplinary Research)
 
 # Todo list for PhD by Research
-(last updated 10 Jan 2018)
+(last updated 16 Jan 2018)
 - Verify whether you have any language course requirements (Bahasa Malaysia, English)
 - Complete your **Progress Report** at the end of each semester.
   - fill out through [MyUM](http://myum.um.edu.my/) Top Menu: Services → Progress Report
 - Register (and make payment) at [e-Registration](https://pgregistration.um.edu.my/) at the beginning of each semester.
 - Register and complete the **Research Methodology Course** by **2nd** semester. [TODO: add course code]
 - Present your **Proposal Defence** by **2nd** semester.
-  - arrange through the 
+  - send request letter [✔] to Dean's office
+  - send appointment letters [✔] to all panel members
+  - send circular through UMInfo mailing list
+  - collect attendance list [✔] and committee assessment [✔] and send to Dean's office
 - Present your **Candidature Defence** by **5th** semester.
+  - send request letter [✔] to Dean's office
+  - send appointment letters [✔] to all panel members
+  - send circular through UMInfo mailing list
+  - collect attendance list [✔] and committee assessment [✔] and send to Dean's office
 - Present your **Thesis Seminar** before your 3 Months' Notice.
+  - 
+  - send circular through UMInfo mailing list
+  - collect attendance list [✔] and committee assessment [✔] and send to Dean's office
 - Submit your **3 Months' Notice** before submitting your thesis / viva voce.
   - apply through [MyUM](http://myum.um.edu.my/) Main Menu: Postgraduate → Research → Thesis
 ## Reference Documentation / Forms
