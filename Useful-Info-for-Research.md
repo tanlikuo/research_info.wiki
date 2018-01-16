@@ -22,16 +22,16 @@ Apply at [MyGrants](http://portal.mygrants.gov.my/) website. Applications should
   - send request letter [✔] to Dean's office
   - send appointment letters [✔] to all panel members
   - send circular through UMInfo mailing list
-  - collect attendance list [✔] and committee assessment [✔] and send to Dean's office
+  - collect attendance list [✔] and committee assessment [✔] and send to Dean's office (Pn Geeta)
 - Present your **Candidature Defence** by **5th** semester.
   - send request letter [✔] to Dean's office
   - send appointment letters [✔] to all panel members
   - send circular through UMInfo mailing list
-  - collect attendance list [✔] and committee assessment [✔] and send to Dean's office
+  - collect attendance list [✔] and committee assessment [✔] and send to Dean's office (Pn Geeta)
 - Present your **Thesis Seminar** before your 3 Months' Notice.
   - (missing info)
   - send circular through UMInfo mailing list
-  - collect attendance list [✔] and committee assessment [✔] and send to Dean's office
+  - collect attendance list [✔] and committee assessment [✔] and send to Dean's office (Pn Geeta)
 - Submit your **3 Months' Notice** before submitting your thesis / viva voce.
   - apply through [MyUM](http://myum.um.edu.my/) Main Menu: Postgraduate → Research → Thesis
 ## Reference Documentation / Forms
